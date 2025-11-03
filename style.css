@@ -1,0 +1,639 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+    background: linear-gradient(to bottom, #ffffff, #ffe4f2); 
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent for scrolling */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #999; /* Default gray */
+}
+
+nav a:hover {
+    color: #edbed5; /* Pink on hover */
+}
+
+nav .active a {
+    color: #ff69b4; /* Active pink */
+}
+
+.hire-button {
+    background: linear-gradient(to right, #a21573, #9d4edd);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.home{
+    height: 100vh;
+    background-image: url('https://media.istockphoto.com/id/1409345663/photo/business-concept-top-view-photo-of-workplace-keyboard-computer-mouse-cup-of-coffee-clips.jpg?s=612x612&w=0&k=20&c=JG5xoFHZpj2tzF2st5Es7RtSvPELRocrb0hRMPa0lBg=');
+    /* background-color: #eaa3c6; */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #9a2861; /* Pink text color */
+    position: relative;
+}
+
+.primary {
+    background-color: #ff69b4;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.secondary {
+    background-color: transparent;
+    color: #ff69b4;
+    border: 2px solid #ff69b4;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+/*  */
+
+.topic{
+    text-align: center;
+    font-size: 36px;
+    color: #060606;
+    margin-top: 20px;
+}
+
+.para{
+    width: 60%;
+    margin: 20px auto;
+    font-size: 18px;
+    color: #333;
+}
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 100px 40px 40px;
+    box-sizing: border-box;
+}
+
+.about-content {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 40px;
+}
+
+.text-column {
+    flex: 1;
+    color: #333;
+    font-size: 18px;
+}
+
+.text-column p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.text-column h3 {
+    font-size: 24px;
+    margin: 40px 0 20px;
+    color: #333;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background-color: #ffe4f2; /* Light pink pills */
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.image-column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.profile-wrapper {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.profile-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+    position: relative;
+}
+
+.topicPro{
+    text-align: center;
+    font-size: 36px;
+    color: #060606;
+    margin-bottom: 10px;
+    margin-top: 90px;
+}
+
+.intro{
+    text-align: center;
+    width: 100%;
+    margin-top: 70px;
+    font-size: 18px;
+    color: #333;
+}
+
+.project-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card {
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:4px 6px 20px rgba(0,0,0,.08); 
+    text-align:left;
+    display:inline-block;
+    margin: 10px;
+}
+
+.project-card img {
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.project-card h3 {
+    margin:20px 20px 10px; 
+    font-size:20px;
+}
+.project-card p {
+    margin:0 20px 15px;
+    font-size:15px;
+    color:#666;
+}
+.tech {
+    display:flex;
+    gap:8px; 
+    flex-wrap:wrap;  
+    margin:0 20px 20px;
+}
+
+.tech span {
+    background:#f0e6ff;
+    color:#555; 
+    padding:4px 10px;
+    border-radius:12px; 
+    font-size:13px;
+}
+
+.home-scl a{
+    display:inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    font-size: 20px;
+    color:rgb(250, 11, 218);
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+}
+.home-scl a:hover{
+    background: #fdc6ed;
+    color:#4d2843;
+}
+
+/*  */
+
+.topic-contact{
+    text-align: center;
+    font-size: 36px;
+    color: #060606;
+    margin-top: 90px;
+    
+}
+
+.contactPara{
+    width: 60%;
+    margin: 20px auto 60px;
+    font-size: 18px;
+    color: #333;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Makes both children same height */
+    gap: 40px;
+    padding: 0 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Responsive fallback */
+}
+
+.contactMethod,
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    border-radius: 30px;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 580px;
+}
+
+/* Contact Method Box */
+.contactMethod {
+    background-color: #f0e6ff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.topicbox {
+    font-size: 28px;
+    color: #060606;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Form Styling */
+.contact-form {
+    background-color: #ba7999;
+    color: white;
+}
+
+.contact-form h2 {
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 14px;
+    color: #f0e6ff;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background: linear-gradient(to right, #a21573, #9d4edd);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    opacity: 0.9;
+}
+
+/* Box inside contactMethod */
+.box {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #f5cce7, #dbbff3);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.box:hover {
+    transform: translateY(-3px);
+}
+
+.icon {
+    font-size: 28px;
+    margin-right: 15px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+}
+
+.method h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+    color: #333;
+}
+
+.method p {
+    margin: 0;
+    color: #555;
+    font-size: 15px;
+}
+/* Blog */
+.post-header {
+    padding: 1.25rem 1.25rem 0;
+}
+
+.name{
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #333;
+    margin: 20px;
+}
+
+.datee{
+    font-size: 0.875rem;
+    color: #666;
+    margin: 0 20px 20px;
+}
+
+.page-hero {
+    background: linear-gradient(to right, #f3aada, #cb9ef0);
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+    margin-top: 100px;
+    border-radius: 50px;
+    text-align: center;
+    max-width: 800px;
+    margin: 100px auto 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.post-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,.06);
+    transition: all .25s;
+    max-width: 1200px;
+    margin: 50px;
+}
+
+.post-content{
+    padding: 1rem 1.5rem 2rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-btn {
+    background: linear-gradient(to right, #a21573, #9d4edd);
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 200px;
+    margin-top: 20px;
+    align-self: center;
+}
+
+/* footer */
+.footer {
+    background-color: #f7dbf0;
+    color: #ffffff;
+    padding: 3rem 2rem 2rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    border-left: 4px solid #ff1493;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.footer-left h3 {
+    color: #ff1493;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.footer-description {
+    color: #6d6d6d;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.quick-links {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 40px 0;
+  margin: 40px 0;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(216, 27, 96, 0.1);
+  text-align: center;
+}
+
+.quick-links h3 {
+  color: #d81b60;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    background-color: rgba(255, 20, 147, 0.1);
+    border: 1px solid rgba(255, 20, 147, 0.2);
+    border-radius: 0.5rem;
+    color: #ff1493;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background-color: #ff1493;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.social-links {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    background-color: rgba(255, 20, 147, 0.1);
+    border: 1px solid rgba(255, 20, 147, 0.2);
+    border-radius: 0.5rem;
+    color: #ff1493;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-links a:hover {
+    background-color: #ff1493;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ===== Footer Bottom ===== */
+.footer-bottom {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 20, 147, 0.3);
+}
+
+.footer-bottom p {
+    color: #2e2e2e;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer {
+        padding: 2rem 1.5rem;
+    }
+}
+
+.horizontal-links {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+}
+
+.horizontal-links a {
+  color: #a855f7;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0;
+}
+
+.horizontal-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg, #f06292, #d81b60);
+  transition: width 0.3s ease;
+  border-radius: 1px;
+}
+
+.horizontal-links a:hover {
+  color: #d81b60;
+}
+
+.horizontal-links a:hover::after {
+  width: 100%;
+}
+
+.footer-right{
+    display: inline-block;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-content: center;
+}
